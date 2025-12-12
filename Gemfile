@@ -67,7 +67,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "sidekiq", "~> 8.0"
+gem "sidekiq", "~> 8.1"
 gem "httparty", "~> 0.23.2"
 gem "ipfs-http-client", "~> 0.3.2"
 
